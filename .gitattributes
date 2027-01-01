@@ -1,0 +1,2 @@
+# Evidence fixtures are byte-addressed artifacts. Preserve their exact bytes across platforms.
+examples/evidence-package/artifacts/sample-output.txt -text
